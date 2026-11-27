@@ -144,6 +144,11 @@
 - [Установка WSL](https://github.com/Kerminator1973/MLQuickRef/tree/main/cats_and_dogs) с Ubuntu
 - [Динамическое горизонтальное масштабирование](https://github.com/Kerminator1973/WebDevelopment/blob/master/nodejs-cluster.md)
 
+## Автоматизированная обработка логов RedLabel
+
+- [Поиск шаблонов сообщений](https://gitverse.ru/Kerminator1973/Ideas) с помощью **drain**
+- [Автоматизация обработки логов](https://github.com/Kerminator1973/AutomateLogsAnalysis) с помощью больших языковых моделей
+
 ### Дополнительно
 
 - [Kotlin-приложение, управляющее внешним устройством через USB CDC](https://github.com/Kerminator1973/AndroidUsbCDC)
