@@ -64,6 +64,7 @@
 
 ## React
 
+- [Теневой SPCD](https://gitverse.ru/Kerminator1973/ReactSPCD) с Backend и Tailwind
 - Использованием [DataTables.net совместно с React](https://github.com/Kerminator1973/ReactDataTables). Также используется модальный диалог
 - Большой [обзорный документ по React](https://github.com/Kerminator1973/RUFServerLite/blob/main/docs/react.md), включающий MobX, Axios, CORS и хуки
 - Ревизия React-проекта [через два года](https://github.com/Kerminator1973/RUFServerLite/blob/main/docs/react_after_two_years.md) - что стухло и/или изменилось
