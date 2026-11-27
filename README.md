@@ -137,6 +137,13 @@
 - Использование [PM2](https://github.com/Kerminator1973/RUFServerLite/blob/main/docs/nginx.md) в проекте D820 с Orange Pi
 - Что под капотом PM2 - как [работает cluster](https://github.com/Kerminator1973/WebDevelopment/blob/master/nodejs-cluster.md) в Node.js
 
+## Docker / Kebernetes / Load balansing
+
+- Базовые команды и развертывание [Taiga](https://github.com/Kerminator1973/WebDevelopment/blob/master/docker.md)
+- Развертывание приложения [ASP.NET Core 8 в Docker](https://github.com/Kerminator1973/WebDevelopment/blob/master/docker_example.md)
+- [Установка WSL](https://github.com/Kerminator1973/MLQuickRef/tree/main/cats_and_dogs) с Ubuntu
+- [Динамическое горизонтальное масштабирование](https://github.com/Kerminator1973/WebDevelopment/blob/master/nodejs-cluster.md)
+
 ### Дополнительно
 
 - [Kotlin-приложение, управляющее внешним устройством через USB CDC](https://github.com/Kerminator1973/AndroidUsbCDC)
